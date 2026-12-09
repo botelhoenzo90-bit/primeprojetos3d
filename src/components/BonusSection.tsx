@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
-import { Gift, MessageCircle, Lightbulb, Check } from "lucide-react";
+import { Gift, MessageCircle, Lightbulb, Check, Users } from "lucide-react";
 import communityImage from "@/assets/comunidade/comunidade-impressao-3d.webp.asset.json";
 
 const bonuses = [
@@ -58,6 +58,7 @@ const BonusSection = () => {
             <span className="text-xs font-extrabold uppercase text-heading-highlight">Também incluso no seu acesso</span>
             <h3 className="mt-2 text-2xl md:text-3xl font-black leading-tight text-green-title">Comunidade gratuita <span className="text-primary">exclusiva</span></h3>
             <p className="mt-3 text-sm md:text-base leading-relaxed text-muted-foreground">Suas ideias ganham companhia! Participe da nossa comunidade de impressão 3D para tirar dúvidas, compartilhar suas criações e trocar experiências.</p>
+            <p className="mt-3 inline-block rounded-full bg-primary/10 px-4 py-2 text-sm md:text-base font-black leading-snug text-primary"><Users className="mr-2 inline h-4 w-4 -translate-y-0.5 shrink-0" />Mais de <span className="whitespace-nowrap">30 mil donos de impressora 3D</span> já estão nos nossos grupos</p>
             <ul className="mt-5 space-y-3 text-sm font-bold text-green-title text-left">
               <li className="flex items-center gap-3"><MessageCircle className="h-5 w-5 shrink-0 text-primary" /> Tire dúvidas sobre impressão 3D</li>
               <li className="flex items-center gap-3"><Lightbulb className="h-5 w-5 shrink-0 text-primary" /> Troque ideias para novos projetos</li>

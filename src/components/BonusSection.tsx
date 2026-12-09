@@ -62,7 +62,7 @@ const BonusSection = () => {
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground"><Users className="h-5 w-5" /></span>
               <span className="min-w-0 text-center leading-tight md:text-left">
                 <span className="block text-base md:text-lg font-black text-primary">Mais de 30 mil donos de impressora 3D</span>
-                <span className="block text-xs md:text-sm font-bold text-primary/80">já estão em grupos de impressão 3D</span>
+                <span className="block text-xs md:text-sm font-bold text-primary/80">já estão nos grupos</span>
               </span>
             </div>
             <ul className="mt-5 space-y-3 text-sm font-bold text-green-title text-left">

@@ -57,12 +57,12 @@ const BonusSection = () => {
           <div className="min-w-0 text-center md:text-left">
             <span className="text-xs font-extrabold uppercase text-heading-highlight">Também incluso no seu acesso</span>
             <h3 className="mt-2 text-2xl md:text-3xl font-black leading-tight text-green-title">Comunidade gratuita <span className="text-primary">exclusiva</span></h3>
-            <p className="mt-3 text-sm md:text-base leading-relaxed text-muted-foreground">Suas ideias ganham companhia! Participe da nossa comunidade de impressão 3D para tirar dúvidas, compartilhar suas criações e trocar experiências.</p>
-            <div className="mt-4 inline-flex max-w-full items-center gap-3 rounded-xl bg-primary/10 px-4 py-3 text-left">
+            <p className="mt-3 text-sm md:text-base leading-relaxed text-muted-foreground">Suas ideias ganham companhia! Participe da comunidade de impressão 3D para tirar dúvidas, compartilhar suas criações e trocar experiências.</p>
+            <div className="mt-4 inline-flex max-w-full items-center justify-center gap-3 rounded-xl bg-primary/10 px-4 py-3">
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground"><Users className="h-5 w-5" /></span>
-              <span className="min-w-0 leading-tight">
+              <span className="min-w-0 text-center leading-tight md:text-left">
                 <span className="block text-base md:text-lg font-black text-primary">Mais de 30 mil donos de impressora 3D</span>
-                <span className="block text-xs md:text-sm font-bold text-primary/80">já estão nos nossos grupos</span>
+                <span className="block text-xs md:text-sm font-bold text-primary/80">já estão em grupos de impressão 3D</span>
               </span>
             </div>
             <ul className="mt-5 space-y-3 text-sm font-bold text-green-title text-left">

@@ -1,5 +1,4 @@
 # Tasks
-- [x] Reverted the comparison version at the user's request: page restored to the presentation from commit 9e85fcf, new comparison files removed; 39 tests passed.
 - [x] Reduce initial media work and layout shifts: intrinsic hero dimensions, lazy testimonials, near-viewport Wistia. Verify checkout UTMs/sck across all three real Cakto destinations and initialized Pixel event helpers; 31 tests passed, mobile/desktop no overflow/runtime errors. Report conversion obstacles: 100k/R$10 artwork conflicts with 50k Basic, unsupported social proof and lengthy plan lists. Post-publication speed improvement not yet measured.
 - [ ] Confirm Cakto payment-success redirect/native Purchase configuration and Meta receipt — requires sales-platform settings and Events Manager access.
 

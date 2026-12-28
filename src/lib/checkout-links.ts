@@ -65,3 +65,10 @@ export function withMarketingParams(href: string, search: string = window.locati
   }
   return url.toString();
 }
+
+/** Real Cakto checkout destinations shared by every offer presentation. */
+export const CHECKOUT_URLS = {
+  premium: "https://pay.cakto.com.br/vfa8ugj_1323876",
+  upgrade: "https://pay.cakto.com.br/vfhdgrk_1350699",
+  basic: "https://pay.cakto.com.br/buf4wp3_1350697",
+} as const;

@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { ShieldCheck } from "lucide-react";
 import garantiaSelo from "@/assets/garantia-selo.png";
 
-const GuaranteeSection = () => {
+const GuaranteeSection = ({ ctaHref = "#oferta" }: { ctaHref?: string }) => {
   return (
     <section className="py-12 md:py-16 bg-[#EFF7FF]">
       <div className="container mx-auto px-4">
@@ -28,10 +28,10 @@ const GuaranteeSection = () => {
             Garantia de <span className="text-heading-highlight">7 dias</span>
           </h2>
           <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-            Você tem 7 dias para conhecer a biblioteca, explorar as categorias e avaliar os arquivos incluídos no plano. Se o conteúdo não for adequado para você, poderá solicitar o reembolso dentro do prazo, conforme as condições da compra e da plataforma de pagamento.
+            Você tem 7 dias para conhecer a biblioteca, explorar as categorias e avaliar os arquivos incluídos no plano. Se dentro desse prazo você entender que ela não é para você, solicite o reembolso pelas condições da plataforma de pagamento.
           </p>
           <Button asChild className="h-auto whitespace-normal"><a
-            href="#oferta"
+            href={ctaHref}
             className="prime-cta inline-block w-full md:w-auto bg-cta hover:bg-cta-hover text-primary-foreground font-black text-sm md:text-xl px-12 py-5 rounded-full text-center  transition-all uppercase tracking-wide mb-2 "
           >
             GARANTIR MEU ACESSO COM SEGURANÇA →

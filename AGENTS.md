@@ -10,6 +10,7 @@
 - Keep the gallery in the second section with a separate uploaded portrait-collection row above two deterministic mixed category rows and one shared CTA — preserves image proportions and predictable ordering.
 
 - Keep offer prices in a shared pricing module for display and checkout tracking — prevents price/event drift.
+- Keep bonus names, images and displayed values in the shared bonus-content module — prevents the carousel and the two offer presentations from drifting apart.
 
 - Main purchase CTAs share semantic green and crisp black-shadow tokens through the button component; the basic plan keeps its neutral variant to preserve consistent styling.
 - Proxy the CDN asset path to the hosted app in local Vite development — local previews must render the same images as hosted pages.

@@ -11,7 +11,8 @@ import GuaranteeSection from "@/components/GuaranteeSection";
 import DeliverySection from "@/components/DeliverySection";
 import FAQSection from "@/components/FAQSection";
 import FooterSection from "@/components/FooterSection";
-import SalesNotification from "@/components/SalesNotification";
+import ImprovedVersion from "@/components/ImprovedVersion";
+
 const Index = () => (
   <div className="prime-page min-h-screen overflow-x-hidden">
     <UrgencyBar />
@@ -27,9 +28,9 @@ const Index = () => (
       <DeliverySection />
       <CompatibilitySection />
       <FAQSection />
-      <FooterSection />
+      <ImprovedVersion />
+      <FooterSection ctaHref="#oferta-nova" />
     </div>
-    <SalesNotification />
   </div>
 );
 export default Index;

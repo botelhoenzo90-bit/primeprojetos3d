@@ -4,9 +4,9 @@ import { motion } from "framer-motion";
 import { FolderOpen, Users, ShieldCheck } from "lucide-react";
 
 const features = [
-  { icon: FolderOpen, title: "TUDO SEPARADO POR CATEGORIA", desc: "Decoração, utilidades, brinquedos, datas comemorativas e muito mais, organizados para você achar em segundos." },
-  { icon: Users, title: "COMUNIDADE GRATUITA EXCLUSIVA", desc: "Tire dúvidas, troque ideias e compartilhe suas criações com outros apaixonados por impressão 3D." },
-  { icon: ShieldCheck, title: "MODELOS PRONTOS PARA VENDER", desc: "Peças selecionadas com potencial de venda para você imprimir, testar e lucrar sem começar do zero." },
+  { icon: FolderOpen, title: "ENCONTRE EM SEGUNDOS", desc: "Modelos organizados por categoria. Escolha e imprima." },
+  { icon: Users, title: "COMUNIDADE GRATUITA", desc: "Tire dúvidas e troque ideias com quem também imprime." },
+  { icon: ShieldCheck, title: "IMPRIMA E VENDA", desc: "Escolha uma peça, teste e crie seu próximo produto." },
 ];
 
 const NutriSection = () => (
@@ -24,11 +24,11 @@ const NutriSection = () => (
         </div>
       </motion.div>
 
-      <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      <div className="grid md:grid-cols-3 gap-4 max-w-5xl mx-auto">
         {features.map((feature, index) => { const Icon = feature.icon; return (
-          <motion.div key={feature.title} initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.06 }} className="flex items-start gap-3 border-t-2 border-blue-200 pt-5">
-            <div className="rounded-xl bg-white p-3 shadow-sm"><Icon className="w-5 h-5 text-blue-700" /></div>
-            <div><h3 className="font-black text-sm md:text-base text-[#17324D] tracking-wide">{feature.title}</h3><p className="text-sm md:text-base text-slate-600 mt-2 leading-relaxed">{feature.desc}</p></div>
+          <motion.div key={feature.title} initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.06 }} className="flex items-start gap-3 border-t-2 border-blue-200 pt-3">
+            <div className="shrink-0 rounded-xl bg-white p-2 shadow-sm"><Icon className="w-5 h-5 text-blue-700" /></div>
+            <div><h3 className="font-black text-sm text-[#17324D] tracking-wide">{feature.title}</h3><p className="text-sm text-slate-600 mt-1 leading-snug">{feature.desc}</p></div>
           </motion.div>
         ); })}
       </div>

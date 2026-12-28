@@ -240,7 +240,7 @@ const OfferSection = () => {
                     
                     <div className="mt-3 border border-blue-200 rounded-lg p-2 text-center bg-blue-50">
                       <p className="text-xs font-extrabold text-blue-800 flex items-center justify-center gap-1.5">
-                        <span>Acesso pelo</span> <DeliveryChannels />
+                        <span>Receba acesso pelo</span> <DeliveryChannels />
                       </p>
                       <p className="text-[11px] text-slate-600 font-medium mt-0.5">
                         Enviado após a confirmação do pagamento.
@@ -336,7 +336,7 @@ const OfferSection = () => {
 
                     <div className="mt-3 border border-primary/30 rounded-lg p-2 text-center bg-primary/5">
                       <p className="text-xs font-bold text-primary flex items-center justify-center gap-1.5">
-                        <span>Acesso pelo</span> <DeliveryChannels />
+                        <span>Receba acesso pelo</span> <DeliveryChannels />
                       </p>
                       <p className="text-[11px] text-muted-foreground mt-0.5">
                         Enviado após a confirmação do pagamento.
@@ -500,7 +500,7 @@ const OfferSection = () => {
                     'Minecraft, Natal, Copa e mascotes',
                     '+250 luminárias e bichinhos amigurumi',
                     'Canecas temáticas e réplicas de estádios',
-                    'Após confirmação: WhatsApp e e-mail',
+                    'Receba acesso pelo WhatsApp e e-mail',
                     'Pagamento único + garantia de 7 dias',
                   ].map((item) => <li key={item} className="flex items-center gap-2"><Check className="h-4 w-4 shrink-0 text-cta" /><span className="min-w-0">{item}</span></li>)}
                 </ul>

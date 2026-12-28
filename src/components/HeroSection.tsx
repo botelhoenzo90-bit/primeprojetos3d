@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import logo from "@/assets/topo/logo.png.asset.json";
 import headline from "@/assets/topo/titulo-impressora-vendas.webp.asset.json";
 import AccessNotice from "@/components/AccessNotice";
-import megaPack from "@/assets/topo/mega-pack-stl.webp.asset.json";
+import megaPack from "@/assets/topo/mega-pack-natal.webp.asset.json";
 import perfil1 from "@/assets/perfis/perfil-1.webp.asset.json";
 import perfil2 from "@/assets/perfis/perfil-2.webp.asset.json";
 import perfil3 from "@/assets/perfis/perfil-3.webp.asset.json";
@@ -19,16 +19,16 @@ const HeroSection = () => (
         <img src={headline.url} alt="Transforme sua Impressora 3D em uma Máquina de Vendas com mais de 100 mil Arquivos STL prontos para Imprimir e Vender!" width={1600} height={534} fetchPriority="high" className="block w-full h-auto" loading="eager" decoding="async" />
       </h1>
       <div className="w-full max-w-[320px] md:max-w-[400px] overflow-hidden rounded-lg border-4 border-primary bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL por R$ 10,00">
-        <img src={megaPack.url} alt="Mega Pack com mais de 100 mil arquivos STL para impressão 3D por apenas R$ 10,00, acesso imediato e bônus de calculadora de custos e lucros" width={900} height={900} className="block w-full h-auto" loading="eager" decoding="async" />
+        <img src={megaPack.url} alt="Mega Pack com mais de 100 mil arquivos STL para impressão 3D por apenas R$ 10,00, acesso imediato e bônus de calculadora de custos e lucros" width={800} height={800} className="block w-full h-auto" loading="eager" decoding="async" />
       </div>
-      <ul className="mt-4 w-full max-w-md space-y-2.5 text-center font-[Helvetica,Arial,sans-serif] text-sm md:text-base leading-snug text-foreground" aria-label="O que você encontra na biblioteca">
+      <ul className="mt-4 w-fit max-w-full mx-auto space-y-2.5 text-left font-[Helvetica,Arial,sans-serif] text-sm md:text-base leading-snug text-foreground" aria-label="O que você encontra na biblioteca">
         {[
           <><strong>+100 mil arquivos STL</strong> prontos para imprimir</>,
           <>Decoração, utilidades, brinquedos e muito mais</>,
           <><strong>Crie peças</strong> para usar, presentear ou vender</>,
           <><strong>Acesso imediato</strong> à plataforma</>,
         ].map((benefit, index) => (
-          <li key={index} className="flex items-center justify-center gap-2"><CircleCheck className="h-4 w-4 md:h-5 md:w-5 shrink-0 fill-notice-success text-background" aria-hidden="true" /><span>{benefit}</span></li>
+          <li key={index} className="flex items-start gap-2"><CircleCheck className="mt-0.5 h-4 w-4 md:h-5 md:w-5 shrink-0 fill-notice-success text-background" aria-hidden="true" /><span>{benefit}</span></li>
         ))}
       </ul>
       <Button asChild className="mt-4 h-auto w-full max-w-md whitespace-normal bg-cta hover:bg-cta-hover prime-cta text-primary-foreground font-black text-base md:text-lg px-6 py-4 rounded-lg">

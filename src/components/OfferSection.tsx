@@ -8,7 +8,8 @@ import { Check, ShieldCheck, Zap, Gift, X, Sparkles, Crown } from "lucide-react"
 import produtoAsset from "@/assets/oferta/biblioteca-prime-recortada.webp.asset.json";
 const produtoImg = produtoAsset.url;
 const produtoMockup = produtoAsset.url;
-import paymentMethods from "@/assets/payment-methods.png";
+import paymentMethods from "@/assets/oferta/compra-segura-pagamentos.webp.asset.json";
+import { DeliveryChannels } from "@/components/AccessNotice";
 
 const premiumReceberItems = [
   "+100.000 arquivos STL para impressão 3D",
@@ -229,9 +230,9 @@ const OfferSection = () => {
                     </div>
 
                     <img
-                      src={paymentMethods}
-                      alt="Métodos de pagamento aceitos: Pix, Visa, Mastercard, Elo, American Express, boleto"
-                      className="w-full max-w-md mx-auto mt-3"
+                      src={paymentMethods.url}
+                      alt="Compra 100% segura: Pix, cartão de crédito e débito, Apple Pay e Google Pay"
+                      width={1000} height={333} className="w-full max-w-md mx-auto mt-3"
                       loading="lazy"
                       decoding="async"
                     />
@@ -239,8 +240,7 @@ const OfferSection = () => {
                     
                     <div className="mt-3 border border-blue-200 rounded-lg p-2 text-center bg-blue-50">
                       <p className="text-xs font-extrabold text-blue-800 flex items-center justify-center gap-1.5">
-                        <Zap className="w-4 h-4" />
-                        Acesso pelo WhatsApp e e-mail
+                        <span>Acesso pelo</span> <DeliveryChannels />
                       </p>
                       <p className="text-[11px] text-slate-600 font-medium mt-0.5">
                         Enviado após a confirmação do pagamento.
@@ -327,17 +327,16 @@ const OfferSection = () => {
                     </div>
 
                     <img
-                      src={paymentMethods}
-                      alt="Métodos de pagamento aceitos"
-                      className="w-full max-w-md mx-auto mt-3"
+                      src={paymentMethods.url}
+                      alt="Compra 100% segura: Pix, cartão de crédito e débito, Apple Pay e Google Pay"
+                      width={1000} height={333} className="w-full max-w-md mx-auto mt-3"
                       loading="lazy"
                       decoding="async"
                     />
 
                     <div className="mt-3 border border-primary/30 rounded-lg p-2 text-center bg-primary/5">
                       <p className="text-xs font-bold text-primary flex items-center justify-center gap-1.5">
-                        <Zap className="w-4 h-4" />
-                        Acesso pelo WhatsApp e e-mail
+                        <span>Acesso pelo</span> <DeliveryChannels />
                       </p>
                       <p className="text-[11px] text-muted-foreground mt-0.5">
                         Enviado após a confirmação do pagamento.
@@ -457,10 +456,7 @@ const OfferSection = () => {
                   Continuar com o Básico — {OFFER_PRICES.basic.toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}
                 </a></Button>
 
-                <div className="flex items-center justify-center gap-1.5 mt-1.5 text-[10px] text-muted-foreground">
-                  <ShieldCheck className="w-3 h-3 text-green-700" />
-                  <span>Pagamento 100% seguro</span>
-                </div>
+                <img src={paymentMethods.url} alt="Compra 100% segura: Pix, cartão de crédito e débito, Apple Pay e Google Pay" width={1000} height={333} className="w-full max-w-[280px] h-auto mx-auto mt-2" />
               </div>
             </motion.div>
           </motion.div>
@@ -516,9 +512,8 @@ const OfferSection = () => {
                     <a href={checkoutHref("basic")} onClick={(e) => { setShowBasicUpsell(false); handleCheckout(e, "basic"); }}>Continuar com o Básico — {OFFER_PRICES.basic.toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}</a>
                   </Button>
                 </div>
-                <div className="upgrade-payment mt-2 flex items-center justify-center gap-2">
-                  <img src={paymentMethods} alt="Métodos de pagamento aceitos" className="w-36 h-8 object-contain" />
-                  <span className="flex items-center gap-1 text-[10px] font-semibold text-muted-foreground"><ShieldCheck className="h-4 w-4 shrink-0 text-cta" />Pagamento seguro</span>
+                <div className="upgrade-payment mt-2 flex justify-center">
+                  <img src={paymentMethods.url} alt="Compra 100% segura: Pix, cartão de crédito e débito, Apple Pay e Google Pay" width={1000} height={333} className="w-full max-w-[280px] h-auto object-contain" />
                 </div>
               </div>
             </motion.div>

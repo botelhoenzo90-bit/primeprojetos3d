@@ -1,9 +1,15 @@
+import { Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { formatOfferPrice, OFFER_PRICES } from "@/lib/offer-prices";
 import logo from "@/assets/topo/logo.png.asset.json";
 import headline from "@/assets/topo/titulo-impressora.webp.asset.json";
-import biblioteca100mil from "@/assets/topo/biblioteca-100mil.webp.asset.json";
-
+import megaPack from "@/assets/topo/mega-pack-stl.webp.asset.json";
+import perfil1 from "@/assets/perfis/perfil-1.webp.asset.json";
+import perfil2 from "@/assets/perfis/perfil-2.webp.asset.json";
+import perfil3 from "@/assets/perfis/perfil-3.webp.asset.json";
+import perfil4 from "@/assets/perfis/perfil-4.webp.asset.json";
+import perfil5 from "@/assets/perfis/perfil-5.webp.asset.json";
+import perfil6 from "@/assets/perfis/perfil-6.webp.asset.json";
+const profiles = [perfil1, perfil2, perfil3, perfil4, perfil5, perfil6];
 const HeroSection = () => (
   <section className="prime-hero bg-cream text-green-title py-6 md:py-10">
     <div className="max-w-6xl mx-auto px-4 flex flex-col items-center text-center">
@@ -11,15 +17,22 @@ const HeroSection = () => (
       <h1 className="mb-4 w-full max-w-4xl">
         <img src={headline.url} alt="Transforme sua Impressora 3D em uma Máquina de Criar Produtos que Vendem Todos os Dias" width={1600} height={486} fetchPriority="high" className="block w-full h-auto" loading="eager" decoding="async" />
       </h1>
-      <p className="hero-subtitle w-full max-w-4xl text-green-title text-base sm:text-lg md:text-2xl font-extrabold leading-snug md:leading-tight mb-5">Acesse <strong className="inline-block whitespace-nowrap rounded-md bg-primary text-primary-foreground px-2 py-0.5">arquivos STL</strong> prontos para imprimir e crie produtos incríveis para vender todos os dias.</p>
-      <div className="w-full max-w-[320px] md:max-w-[400px] overflow-hidden rounded-lg border-4 border-primary bg-muted" aria-label="Divulgação da Prime Biblioteca 3D">
-        <img src={biblioteca100mil.url} alt="Mega Pack de arquivos STL para impressão 3D" width={1000} height={1000} className="block w-full h-auto" loading="eager" decoding="async" />
+      <p className="hero-subtitle w-full max-w-4xl text-green-title text-base sm:text-lg md:text-2xl font-extrabold leading-snug md:leading-tight mb-5">Acesse mais de <strong className="inline-block whitespace-nowrap rounded-md bg-primary text-primary-foreground px-2 py-0.5">100 mil arquivos STL</strong> prontos para imprimir e crie produtos incríveis para vender todos os dias.</p>
+      <div className="w-full max-w-[320px] md:max-w-[400px] overflow-hidden rounded-lg border-4 border-primary bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL por R$ 10,00">
+        <img src={megaPack.url} alt="Mega Pack com mais de 100 mil arquivos STL para impressão 3D por apenas R$ 10,00, acesso imediato e bônus de calculadora de custos e lucros" width={900} height={900} className="block w-full h-auto" loading="eager" decoding="async" />
       </div>
-      <p className="mt-3 max-w-md text-xs sm:text-sm font-bold leading-relaxed text-green-title">Básico: +50 mil arquivos por {formatOfferPrice(OFFER_PRICES.basic)} • Premium: +100 mil arquivos por {formatOfferPrice(OFFER_PRICES.premium)}.</p>
       <Button asChild className="mt-4 h-auto w-full max-w-md whitespace-normal bg-cta hover:bg-cta-hover prime-cta text-primary-foreground font-black text-base md:text-lg px-6 py-4 rounded-lg">
         <a href="#oferta">GARANTIR MEU ACESSO AGORA <span aria-hidden="true">↓</span></a>
       </Button>
-      <p className="mt-4 text-xs sm:text-sm font-extrabold text-green-title">Pagamento único • Acesso digital • Garantia de 7 dias</p>
+      <div className="mt-4 flex flex-col items-center gap-2">
+        <div className="flex justify-center -space-x-2" aria-label="Fotos ilustrativas de perfis">
+          {profiles.map((profile, i) => <img key={profile.asset_id} src={profile.url} alt={`Perfil ilustrativo ${i + 1}`} className="w-11 h-11 rounded-full object-cover border-2 border-background" />)}
+        </div>
+        <div className="flex items-center justify-center gap-2 sm:gap-3">
+          <div className="flex shrink-0 gap-0.5 text-gold" aria-label="Cinco estrelas decorativas">{Array.from({ length: 5 }, (_, i) => <Star key={i} className="h-4 w-4 sm:h-[18px] sm:w-[18px] fill-current" />)}</div>
+          <p className="whitespace-nowrap text-xs sm:text-sm md:text-base font-extrabold text-[#17324D]">4,9 / 5,0 <span className="font-medium text-muted-foreground">• 3742 avaliações!</span></p>
+        </div>
+      </div>
     </div>
   </section>
 );

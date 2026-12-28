@@ -1,12 +1,11 @@
 import React, { useState } from "react";
 import { OFFER_PRICES } from "@/lib/offer-prices";
-import { CHECKOUT_URLS, withMarketingParams } from "@/lib/checkout-links";
-import { BONUS_CONTENT } from "@/lib/bonus-content";
+import { withMarketingParams } from "@/lib/checkout-links";
 import { rememberCheckoutStart, trackInitiateCheckout, type CheckoutPlan } from "@/lib/meta-events";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 import { Check, ShieldCheck, Zap, Gift, X, Sparkles, Crown } from "lucide-react";
-import produtoAsset from "@/assets/topo/biblioteca-100mil.webp.asset.json";
+import produtoAsset from "@/assets/oferta/biblioteca-prime-recortada.webp.asset.json";
 const produtoImg = produtoAsset.url;
 const produtoMockup = produtoAsset.url;
 import paymentMethods from "@/assets/payment-methods.png";
@@ -22,11 +21,40 @@ const premiumReceberItems = [
   "Garantia de 7 dias",
 ];
 
-const premiumBonusItems = BONUS_CONTENT.map((bonus) => bonus.title);
+const premiumBonusItems = [
+  "Pack de Veículos 3D",
+  "Coleção de Heróis",
+  "Pack de Chaveiros",
+  "Modelos Flexíveis e Articulados",
+  "Clássicos dos Desenhos",
+  "Cosplay 3D e Máscaras",
+  "Coleção Pokémon",
+  "Coleção de Natal",
+  "Coleção Copa do Mundo",
+  "Mascotes Esportivos",
+  "Mais de 250 Luminárias 3D",
+  "Bichinhos Amigurumi 3D",
+  "Coleção estilo LEGO",
+  "Universo Minecraft",
+  "Porta-copos Monster",
+  "Canecas de Times",
+  "Réplicas de Estádios",
+  "Caneca Estilo Moletom",
+  "Canecas de Games",
+];
 
-const bonusPrice = (index: number) => `${BONUS_CONTENT[index % BONUS_CONTENT.length].price},00`;
+const bonusPrices = [
+  47, 39, 27, 57, 34, 67, 44, 54, 37, 49,
+  62, 32, 41, 58, 29, 36, 45, 33, 51,
+];
 
-const CHECKOUT: Record<CheckoutPlan, string> = CHECKOUT_URLS;
+const bonusPrice = (index: number) => `${bonusPrices[index % bonusPrices.length]},00`;
+
+const CHECKOUT: Record<CheckoutPlan, string> = {
+  premium: "https://pay.cakto.com.br/vfa8ugj_1323876",
+  upgrade: "https://pay.cakto.com.br/vfhdgrk_1350699",
+  basic: "https://pay.cakto.com.br/buf4wp3_1350697",
+};
 
 const basicReceberItems = [
   "+50.000 arquivos STL",
@@ -127,8 +155,6 @@ const OfferSection = () => {
                   <img
                     src={produtoImg}
                       alt="Biblioteca digital de arquivos STL para impressão 3D"
-                    width={1000}
-                    height={1000}
                     className="w-full h-auto object-contain mx-auto rounded-lg mb-4"
                     loading="lazy"
                     decoding="async"

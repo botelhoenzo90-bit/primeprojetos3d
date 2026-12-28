@@ -115,7 +115,7 @@ const RecipeCarousel = () => (
       ))}
     </div>
     <div className="container mx-auto px-4">
-      <SectionCTA label="GARANTIR MINHA BIBLIOTECA 3D" />
+      <SectionCTA label="GARANTIR MINHA BIBLIOTECA 3D" notice="guarantee" />
     </div>
   </section>
 );

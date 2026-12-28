@@ -29,18 +29,18 @@ const premiumBonusItems = [
   "Clássicos dos Desenhos",
   "Cosplay 3D e Máscaras",
   "Coleção Pokémon",
-  "Coleção de Natal",
+  "Personagens Estilo Crochê",
   "Coleção Copa do Mundo",
   "Mascotes Esportivos",
   "Mais de 250 Luminárias 3D",
-  "Bichinhos Amigurumi 3D",
+  "Coleção Dragon Ball",
   "Coleção estilo LEGO",
   "Universo Minecraft",
   "Porta-copos Monster",
+  "Canecas de Games",
   "Canecas de Times",
   "Réplicas de Estádios",
   "Caneca Estilo Moletom",
-  "Canecas de Games",
 ];
 
 const bonusPrices = [

@@ -1,3 +1,4 @@
+import AccessNotice from "@/components/AccessNotice";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Gift, MessageCircle, Lightbulb, Check, Users } from "lucide-react";
@@ -11,18 +12,18 @@ const bonuses = [
   { image: "desenhos.webp", title: "Clássicos dos Desenhos", desc: "Referências nostálgicas para ampliar a variedade do seu catálogo." },
   { image: "cosplay.webp", title: "Cosplay 3D", desc: "Peças e máscaras para projetos maiores e de apresentação elaborada." },
   { image: "pokemon.webp", title: "Coleção Pokémon", desc: "Modelos para explorar o público geek e colecionador." },
-  { image: "natal.webp", title: "Coleção de Natal", desc: "Decorações sazonais para planejar produtos em épocas comemorativas." },
+  { image: "natal.webp", title: "Personagens Estilo Crochê", desc: "Personagens com textura de crochê para presentes e colecionáveis." },
   { image: "copa.webp", title: "Coleção Copa do Mundo", desc: "Ideias temáticas para planejar impressões ligadas a eventos esportivos." },
   { image: "mascotes.webp", title: "Mascotes Esportivos", desc: "Modelos temáticos para explorar públicos de times e comunidades locais." },
   { image: "luminarias_bonus.webp", title: "Luminárias 3D", desc: "Peças decorativas com luz para testar projetos diferenciados." },
-  { image: "amigurumi.webp", title: "Bichinhos Amigurumi 3D", desc: "Modelos com visual fofo para decoração, presentes e colecionáveis." },
+  { image: "amigurumi.webp", title: "Coleção Dragon Ball", desc: "Personagens e figuras inspirados no universo Dragon Ball." },
   { image: "lego_bonus.webp", title: "Coleção estilo LEGO", desc: "Minifiguras, organizadores e peças inspiradas em construções modulares." },
   { image: "minecraft_bonus.webp", title: "Universo Minecraft", desc: "Personagens, blocos e objetos com estética pixelada." },
-  { image: "MLWW9d1.png", title: "Coleção especial 15", desc: "Mais modelos para ampliar suas possibilidades de impressão." },
-  { image: "VcahILv.png", title: "Coleção especial 16", desc: "Uma seleção extra de projetos para explorar novas ideias." },
-  { image: "gg0YzCN.png", title: "Coleção especial 17", desc: "Conteúdos adicionais para diversificar seu catálogo." },
-  { image: "kMoygo7.png", title: "Coleção especial 18", desc: "Mais referências visuais para seus próximos projetos." },
-  { image: "zuajik7.png", title: "Coleção especial 19", desc: "Uma coleção extra para ampliar seus projetos." },
+  { image: "MLWW9d1.png", title: "Porta-copos Monster", desc: "Suportes temáticos para copos e latas." },
+  { image: "VcahILv.png", title: "Canecas de Games", desc: "Canecas temáticas inspiradas no universo dos games." },
+  { image: "gg0YzCN.png", title: "Canecas de Times", desc: "Canecas temáticas para torcedores de futebol." },
+  { image: "kMoygo7.png", title: "Réplicas de Estádios", desc: "Miniaturas de estádios para decorar e colecionar." },
+  { image: "zuajik7.png", title: "Caneca Estilo Moletom", desc: "Canecas com visual e textura inspirados em moletons." },
 ];
 
 const BonusSection = () => {
@@ -74,7 +75,7 @@ const BonusSection = () => {
         </article>
         <div className="text-center mt-8 flex flex-col items-center">
           <Button asChild className="h-auto whitespace-normal"><a href="#oferta" className="prime-cta inline-block w-full md:w-auto bg-cta hover:bg-cta-hover text-primary-foreground font-black text-sm md:text-xl px-10 py-5 rounded-full text-center  transition-all uppercase tracking-wide mb-2">GARANTIR A BIBLIOTECA COM BÔNUS</a></Button>
-          <p className="text-xs md:text-sm text-[#334155] font-semibold">🛡️ Garantia de 7 dias • Acesso digital</p>
+          <AccessNotice variant="guarantee" />
         </div>
       </div>
     </section>

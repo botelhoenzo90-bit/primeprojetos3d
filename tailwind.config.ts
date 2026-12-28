@@ -67,6 +67,7 @@ export default {
         },
         urgency: "hsl(var(--urgency-red))",
         gold: "hsl(var(--gold))",
+        "notice-success": "hsl(var(--notice-success))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",

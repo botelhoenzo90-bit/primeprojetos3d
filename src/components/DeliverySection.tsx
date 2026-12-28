@@ -1,5 +1,6 @@
-import { Download, Printer, Gift, LockKeyhole } from "lucide-react";
+import { Download, Printer, Gift } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import AccessNotice from "@/components/AccessNotice";
 
 const items = [
   { icon: Download, title: "1. Baixe os arquivos STL" },
@@ -20,8 +21,7 @@ const DeliverySection = () => (
         ))}
       </div>
       <Button asChild className="prime-cta mt-7 h-auto w-full max-w-md whitespace-normal rounded-lg bg-cta px-5 py-4 text-sm md:text-base font-black text-primary-foreground hover:bg-cta-hover"><a href="#oferta">QUERO MEU ACESSO AGORA</a></Button>
-      <p className="mt-3 flex items-center justify-center gap-1.5 text-[11px] md:text-xs text-muted-foreground"><LockKeyhole className="h-3 w-3" aria-hidden="true" /> Acesso imediato · 100% seguro</p>
-      <p className="mx-auto mt-3 max-w-md text-[10px] md:text-xs leading-relaxed text-muted-foreground">Acesso após a confirmação do pagamento. Para vender peças, confira os direitos de uso de cada arquivo.</p>
+      <AccessNotice variant="delivery" />
     </div>
   </section>
 );

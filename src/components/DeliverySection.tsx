@@ -1,30 +1,27 @@
-import SectionCTA from "@/components/SectionCTA";
-import { motion } from "framer-motion";
-import { Smartphone, Monitor, Printer, Zap } from "lucide-react";
+import { Download, Printer, Gift, LockKeyhole } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const items = [
-  { icon: Smartphone, emoji: "📱", title: "Acesse sua conta", desc: "Entre na plataforma pelo dispositivo compatível." },
-  { icon: Monitor, emoji: "💻", title: "Explore a biblioteca", desc: "Navegue pelas categorias e encontre modelos." },
-  { icon: Printer, emoji: "🖨️", title: "Prepare a impressão", desc: "Baixe o arquivo disponível e abra no seu fatiador." },
-  { icon: Zap, emoji: "⚡", title: "Comece sem esperar", desc: "O acesso é liberado após a confirmação do pagamento." },
+  { icon: Download, title: "1. Baixe os arquivos STL" },
+  { icon: Printer, title: "2. Imprima na sua impressora 3D" },
+  { icon: Gift, title: "3. Use, presenteie ou venda" },
 ];
 
 const DeliverySection = () => (
-  <section className="py-12 md:py-16 bg-white border-b border-blue-100">
-    <div className="container mx-auto px-4 max-w-5xl">
-      <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-10">
-        <span className="inline-flex items-center gap-1.5 bg-blue-50 text-blue-800 text-xs md:text-sm font-black uppercase tracking-wider px-4 py-2 rounded-full border border-blue-100">ACESSO PELA PLATAFORMA</span>
-        <h2 className="text-3xl md:text-5xl font-black text-[#17324D] leading-tight mt-4">Como você vai <span className="text-blue-700">acessar:</span></h2>
-        <p className="text-slate-600 font-semibold text-base md:text-lg mt-3 max-w-2xl mx-auto">Depois da confirmação do pagamento, siga as instruções para entrar na plataforma e começar a explorar os arquivos.</p>
-      </motion.div>
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-        {items.map((item, i) => (
-          <motion.div key={item.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="bg-[#F4F8FC] rounded-2xl p-5 md:p-6 border border-blue-100 shadow-sm text-center flex flex-col items-center">
-            <div className="text-4xl mb-3">{item.emoji}</div><h3 className="text-base md:text-lg font-extrabold text-[#17324D] mb-1">{item.title}</h3><p className="text-sm text-slate-600 font-medium">{item.desc}</p>
-          </motion.div>
+  <section className="bg-sage-light px-4 py-10 md:py-14 text-center" aria-label="Como funciona">
+    <div className="mx-auto max-w-2xl">
+      <h2 className="mb-7 text-2xl md:text-3xl font-black text-green-title">COMO <span className="text-heading-highlight">FUNCIONA?</span></h2>
+      <div className="grid grid-cols-3 gap-3 md:gap-8">
+        {items.map(({ icon: Icon, title }) => (
+          <div key={title} className="flex flex-col items-center">
+            <div className="mb-3 flex h-12 w-12 md:h-14 md:w-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-md"><Icon className="h-5 w-5 md:h-6 md:w-6" aria-hidden="true" /></div>
+            <h3 className="text-[11px] sm:text-sm md:text-base font-extrabold leading-snug text-green-title">{title}</h3>
+          </div>
         ))}
       </div>
-      <SectionCTA label="GARANTIR MEU ACESSO AGORA" />
+      <Button asChild className="prime-cta mt-7 h-auto w-full max-w-md whitespace-normal rounded-lg bg-cta px-5 py-4 text-sm md:text-base font-black text-primary-foreground hover:bg-cta-hover"><a href="#oferta">QUERO MEU ACESSO AGORA</a></Button>
+      <p className="mt-3 flex items-center justify-center gap-1.5 text-[11px] md:text-xs text-muted-foreground"><LockKeyhole className="h-3 w-3" aria-hidden="true" /> Acesso imediato · 100% seguro</p>
+      <p className="mx-auto mt-3 max-w-md text-[10px] md:text-xs leading-relaxed text-muted-foreground">Acesso após a confirmação do pagamento. Para vender peças, confira os direitos de uso de cada arquivo.</p>
     </div>
   </section>
 );

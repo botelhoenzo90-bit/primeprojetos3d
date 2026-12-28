@@ -1,5 +1,6 @@
 import UrgencyBar from "@/components/UrgencyBar";
 import HeroSection from "@/components/HeroSection";
+import SalesVideoSection from "@/components/SalesVideoSection";
 import CompatibilitySection from "@/components/CompatibilitySection";
 import RecipeCarousel from "@/components/RecipeCarousel";
 import VSLSection from "@/components/VSLSection";
@@ -17,15 +18,16 @@ const Index = () => (
     <UrgencyBar />
     <div className="pt-[37px] md:pt-10">
       <HeroSection />
+      <SalesVideoSection />
       <RecipeCarousel />
       <VSLSection />
       <NutriSection />
+      <CompatibilitySection />
+      <DeliverySection />
       <TestimonialsSection />
       <BonusSection />
       <OfferSection />
       <GuaranteeSection />
-      <DeliverySection />
-      <CompatibilitySection />
       <FAQSection />
       <FooterSection />
     </div>

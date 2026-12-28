@@ -13,6 +13,9 @@ const FooterSection = () => (
       <p className="text-cream/90 text-sm font-bold font-body">
         © 2026 Prime Projetos 3D. Todos os direitos reservados.
       </p>
+      <p className="mx-auto max-w-2xl text-xs leading-relaxed text-cream/70">
+        Este site não é afiliado ao Facebook, Instagram ou WhatsApp, nem é endossado por essas plataformas. Facebook, Instagram e WhatsApp são marcas da Meta Platforms, Inc. Este é um produto digital. A compra deste material não garante resultados de vendas ou ganhos financeiros; os resultados dependem de cada pessoa.
+      </p>
       <PrivacyPreferences />
     </div>
   </footer>

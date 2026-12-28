@@ -239,8 +239,8 @@ const OfferSection = () => {
 
                     
                     <div className="mt-3 border border-blue-200 rounded-lg p-2 text-center bg-blue-50">
-                      <p className="text-xs font-extrabold text-blue-800 flex items-center justify-center gap-1.5">
-                        <span>Receba acesso pelo</span> <DeliveryChannels />
+                      <p className="text-xs font-extrabold text-blue-800 flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1">
+                        <span className="whitespace-nowrap">Receba acesso pelo</span> <DeliveryChannels />
                       </p>
                       <p className="text-[11px] text-slate-600 font-medium mt-0.5">
                         Enviado após a confirmação do pagamento.
@@ -335,8 +335,8 @@ const OfferSection = () => {
                     />
 
                     <div className="mt-3 border border-primary/30 rounded-lg p-2 text-center bg-primary/5">
-                      <p className="text-xs font-bold text-primary flex items-center justify-center gap-1.5">
-                        <span>Receba acesso pelo</span> <DeliveryChannels />
+                      <p className="text-xs font-bold text-primary flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1">
+                        <span className="whitespace-nowrap">Receba acesso pelo</span> <DeliveryChannels />
                       </p>
                       <p className="text-[11px] text-muted-foreground mt-0.5">
                         Enviado após a confirmação do pagamento.

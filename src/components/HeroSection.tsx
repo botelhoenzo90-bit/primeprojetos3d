@@ -18,7 +18,7 @@ const HeroSection = () => (
       <h1 className="mb-4 w-full max-w-4xl">
         <img src={headline.url} alt="Transforme sua Impressora 3D em uma Máquina de Vendas com mais de 100 mil Arquivos STL prontos para Imprimir e Vender!" width={1600} height={534} fetchPriority="high" className="block w-full h-auto" loading="eager" decoding="async" />
       </h1>
-      <div className="w-full max-w-[320px] md:max-w-[400px] overflow-hidden rounded-lg border-4 border-primary bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL por R$ 10,00">
+      <div className="w-full max-w-[320px] md:max-w-[400px] overflow-hidden rounded-lg bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL por R$ 10,00">
         <img src={megaPack.url} alt="Mega Pack com mais de 100 mil arquivos STL para impressão 3D por apenas R$ 10,00, acesso imediato e bônus de calculadora de custos e lucros" width={900} height={900} className="block w-full h-auto" loading="eager" decoding="async" />
       </div>
       <ul className="mt-4 w-fit max-w-full mx-auto space-y-2.5 text-left font-[Helvetica,Arial,sans-serif] text-sm md:text-base leading-snug text-foreground" aria-label="O que você encontra na biblioteca">

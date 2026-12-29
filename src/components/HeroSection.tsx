@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import logo from "@/assets/topo/logo.png.asset.json";
 import headline from "@/assets/topo/titulo-impressora.webp.asset.json";
 import AccessNotice from "@/components/AccessNotice";
-import megaPack from "@/assets/topo/mega-pack-stl-oficina-2.webp.asset.json";
+import megaPack from "@/assets/topo/mega-pack-stl-oficina-3.webp.asset.json";
 import perfil1 from "@/assets/perfis/perfil-1.webp.asset.json";
 import perfil2 from "@/assets/perfis/perfil-2.webp.asset.json";
 import perfil3 from "@/assets/perfis/perfil-3.webp.asset.json";

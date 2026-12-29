@@ -1,7 +1,7 @@
 import { Star, CircleCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/topo/logo.png.asset.json";
-import headline from "@/assets/topo/titulo-impressora-vendas.webp.asset.json";
+import headline from "@/assets/topo/titulo-impressora.webp.asset.json";
 import AccessNotice from "@/components/AccessNotice";
 import megaPack from "@/assets/topo/mega-pack-stl-oficina-2.webp.asset.json";
 import perfil1 from "@/assets/perfis/perfil-1.webp.asset.json";
@@ -16,7 +16,7 @@ const HeroSection = () => (
     <div className="max-w-6xl mx-auto px-4 flex flex-col items-center text-center">
       <img src={logo.url} alt="Prime Biblioteca 3D" width={700} height={280} className="w-48 md:w-56 h-auto mb-3" loading="eager" decoding="async" />
       <h1 className="mb-4 w-full max-w-4xl">
-        <img src={headline.url} alt="Transforme sua Impressora 3D em uma Máquina de Vendas com mais de 100 mil Arquivos STL prontos para Imprimir e Vender!" width={1600} height={534} fetchPriority="high" className="block w-full h-auto" loading="eager" decoding="async" />
+        <img src={headline.url} alt="Transforme sua Impressora 3D em uma Máquina de Criar Produtos que Vendem Todos os Dias" width={1600} height={486} fetchPriority="high" className="block w-full h-auto" loading="eager" decoding="async" />
       </h1>
       <p className="w-full max-w-4xl text-green-title text-base sm:text-lg md:text-2xl font-extrabold leading-snug md:leading-tight mb-5">Acesse mais de <strong className="inline-block whitespace-nowrap rounded-md bg-primary text-primary-foreground px-2 py-0.5">100 mil arquivos STL</strong> prontos para imprimir e crie produtos incríveis para vender todos os dias.</p>
       <div className="w-full max-w-[320px] md:max-w-[400px] overflow-hidden rounded-lg border-4 border-primary bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL por R$ 10,00">

@@ -18,8 +18,8 @@ const Index = () => (
     <UrgencyBar />
     <div className="pt-[37px] md:pt-10">
       <HeroSection />
-      <SalesVideoSection />
       <RecipeCarousel />
+      <SalesVideoSection />
       <VSLSection />
       <NutriSection />
       <CompatibilitySection />

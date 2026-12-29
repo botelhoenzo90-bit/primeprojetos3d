@@ -29,7 +29,7 @@ const HeroSection = () => (
           <><strong>Crie peças</strong> para usar, presentear ou vender</>,
           <><strong>Acesso imediato</strong> à plataforma</>,
         ].map((benefit, index) => (
-          <li key={index} className="flex items-center gap-2 rounded-xl border border-primary/25 bg-card px-3 py-2 shadow-sm"><CircleCheck className="h-4 w-4 md:h-5 md:w-5 shrink-0 fill-notice-success text-background" aria-hidden="true" /><span>{benefit}</span></li>
+          <li key={index} className="flex items-center gap-2 rounded-xl border border-topbar/45 bg-topbar/10 px-3 py-2 shadow-sm"><CircleCheck className="h-4 w-4 md:h-5 md:w-5 shrink-0 fill-topbar text-background" aria-hidden="true" /><span>{benefit}</span></li>
         ))}
       </ul>
       <Button asChild className="mt-4 h-auto w-full max-w-md whitespace-normal bg-cta hover:bg-cta-hover prime-cta text-primary-foreground font-black text-base md:text-lg px-6 py-4 rounded-lg">

@@ -9,7 +9,6 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import BonusSection from "@/components/BonusSection";
 import OfferSection from "@/components/OfferSection";
 import GuaranteeSection from "@/components/GuaranteeSection";
-import DeliverySection from "@/components/DeliverySection";
 import FAQSection from "@/components/FAQSection";
 import FooterSection from "@/components/FooterSection";
 import SalesNotification from "@/components/SalesNotification";
@@ -22,10 +21,9 @@ const Index = () => (
       <SalesVideoSection />
       <VSLSection />
       <NutriSection />
-      <CompatibilitySection />
-      <DeliverySection />
       <TestimonialsSection />
       <BonusSection />
+      <CompatibilitySection />
       <OfferSection />
       <GuaranteeSection />
       <FAQSection />

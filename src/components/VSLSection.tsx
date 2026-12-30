@@ -25,7 +25,6 @@ const VSLSection = () => (
           </motion.figure>
         ))}
       </div>
-      <p className="text-center text-xs text-muted-foreground mb-4">Os anúncios são referências de apresentação, não comprovantes de vendas ou garantia de ganhos.</p>
       <div className="text-center"><p className="market-steps inline-block rounded-full border border-blue-200 bg-blue-50 px-5 py-3 text-base md:text-2xl font-black text-[#17324D] shadow-sm"><span className="text-blue-700">Descubra ideias de produtos 3D</span> para criar e vender</p></div>
       <SectionCTA label="ESCOLHER MINHA BIBLIOTECA 3D" notice="delivery" />
     </div>

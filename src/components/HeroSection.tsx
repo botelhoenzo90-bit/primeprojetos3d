@@ -19,7 +19,7 @@ const HeroSection = () => (
         <img src={headline.url} alt="Transforme sua Impressora 3D em uma Máquina de Criar Produtos que Vendem Todos os Dias" width={1600} height={486} fetchPriority="high" className="block w-full h-auto" loading="eager" decoding="async" />
       </h1>
       <p className="w-full max-w-4xl text-green-title text-sm sm:text-base md:text-xl font-extrabold leading-snug md:leading-tight mb-2">Acesse mais de <strong className="inline-block whitespace-nowrap rounded-md bg-primary text-primary-foreground px-2 py-0.5">100 mil arquivos STL</strong> prontos para imprimir e crie produtos incríveis para vender todos os dias.</p>
-      <div className="w-full max-w-[168px] min-[360px]:max-w-[200px] sm:max-w-[240px] md:max-w-[320px] overflow-hidden rounded-lg border-4 border-primary bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL">
+      <div className="w-full max-w-[280px] sm:max-w-[340px] md:max-w-[420px] overflow-hidden rounded-lg bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL">
         <img src={megaPack.url} alt="Mega Pack com mais de 100 mil arquivos STL para impressão 3D, acesso imediato e bônus de calculadora de custos e lucros" width={800} height={800} className="block w-full h-auto" loading="eager" decoding="async" />
       </div>
       <ul className="mt-2 grid w-full max-w-lg grid-cols-2 gap-1.5 text-left font-[Helvetica,Arial,sans-serif] text-xs md:text-sm leading-snug text-foreground sm:grid-cols-2" aria-label="O que você encontra na biblioteca">

@@ -265,9 +265,9 @@ const OfferSection = () => {
                   </h2>
 
                   <div className="text-center mb-4 mt-2">
-                    <span className="text-red-600 font-extrabold line-through text-2xl md:text-3xl block mb-0.5">R$ 47,00</span>
+                    <span className="text-red-600 font-extrabold line-through text-3xl md:text-4xl block mb-0.5">R$ 47,00</span>
                     <p className="text-sm text-foreground font-semibold mb-0.5">por apenas</p>
-                    <div className="text-5xl md:text-6xl font-extrabold text-green-700">
+                    <div className="text-5xl md:text-6xl font-extrabold text-foreground">
                       {OFFER_PRICES.basic.toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}
                     </div>
                   </div>
@@ -281,15 +281,15 @@ const OfferSection = () => {
                     <ul className="space-y-2 inline-flex flex-col">
                       {basicReceberItems.map((item, i) => (
                         <li key={i} className="flex items-center gap-2.5">
-                          <div className="w-5 h-5 rounded-full bg-orange-500/15 flex items-center justify-center flex-shrink-0">
-                            <Check className="w-3.5 h-3.5 text-cta" />
+                          <div className="w-5 h-5 rounded-full bg-notice-success/15 flex items-center justify-center flex-shrink-0">
+                            <Check className="w-3.5 h-3.5 text-notice-success" />
                           </div>
-                          <span className="text-sm font-bold text-green-600">{item}</span>
+                          <span className="text-sm font-bold text-foreground">{item}</span>
                         </li>
                       ))}
                       <li className="flex items-center gap-2.5 rounded-lg border border-border bg-muted/30 p-2 mt-1">
-                        <X className="w-4 h-4 shrink-0 text-muted-foreground" />
-                        <span className="text-xs text-muted-foreground">Sem os 19 bônus temáticos do Premium</span>
+                        <X className="w-4 h-4 shrink-0 text-destructive" />
+                        <span className="text-xs font-semibold text-destructive">Sem os 19 bônus completos do Premium</span>
                       </li>
                     </ul>
                   </div>

@@ -57,3 +57,5 @@
 - [x] Compact desktop hero to mobile style: smaller headline/artwork, four benefit cards in one row, balanced two-line subtitle; button fully visible at 1280x800 and 1440x900, mobile unchanged; 39 tests passed, build OK.
 
 - [x] Return the four hero cards to two columns on desktop; section stays more compact than before (952px vs 1156px), 39 tests passed, build OK.
+
+- [x] Enlarge the four hero cards with bigger letters, kept in two centered columns; 39 tests passed, build OK, verified at 394px/1134px/1280px.

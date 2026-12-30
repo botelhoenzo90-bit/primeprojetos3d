@@ -22,14 +22,14 @@ const HeroSection = () => (
       <div className="w-full max-w-[280px] sm:max-w-[340px] md:max-w-[300px] lg:max-w-[320px] overflow-hidden rounded-lg border-4 border-primary bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL">
         <img src={megaPack.url} alt="Mega Pack Premium com mais de 100 mil arquivos STL para impressão 3D, a partir de R$ 10,00, acesso imediato e bônus premium de calculadora de custos e lucros" width={800} height={800} className="block w-full h-auto" loading="eager" decoding="async" />
       </div>
-      <ul className="mt-1.5 grid w-full max-w-md grid-cols-2 gap-1.5 text-left font-[Helvetica,Arial,sans-serif] text-xs leading-snug text-foreground md:max-w-lg md:grid-cols-2" aria-label="O que você encontra na biblioteca">
+      <ul className="mt-2 grid w-full max-w-lg grid-cols-2 gap-2 text-left font-[Helvetica,Arial,sans-serif] text-sm leading-snug text-foreground md:max-w-xl md:grid-cols-2" aria-label="O que você encontra na biblioteca">
         {[
           <><strong>+100 mil arquivos STL</strong> prontos para imprimir</>,
           <>Decoração, utilidades, brinquedos e muito mais</>,
           <><strong>Crie peças</strong> para usar, presentear ou vender</>,
           <><strong>Acesso imediato</strong> à plataforma</>,
         ].map((benefit, index) => (
-          <li key={index} className="flex items-center gap-1.5 rounded-lg border border-primary/45 bg-primary/10 px-2 py-1.5 shadow-sm"><CircleCheck className="h-4 w-4 md:h-5 md:w-5 shrink-0 fill-primary text-background" aria-hidden="true" /><span>{benefit}</span></li>
+          <li key={index} className="flex items-center gap-2 rounded-xl border border-primary/45 bg-primary/10 px-3 py-2.5 shadow-sm"><CircleCheck className="h-5 w-5 shrink-0 fill-primary text-background" aria-hidden="true" /><span>{benefit}</span></li>
         ))}
       </ul>
       <Button asChild className="mt-2 h-auto w-full max-w-md whitespace-normal bg-cta hover:bg-cta-hover prime-cta text-primary-foreground font-black text-base md:text-lg px-4 py-3 rounded-lg">

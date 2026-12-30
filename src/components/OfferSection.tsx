@@ -64,12 +64,7 @@ const basicReceberItems = [
   "Garantia de 7 dias",
 ];
 
-const basicMissingItems = [
-  "Biblioteca com categorias variadas de modelos",
-  "Arquivos digitais para diferentes projetos",
-  "Modelos para explorar, fatiar e imprimir",
-  "Variedade para novos projetos",
-];
+
 
 const OfferSection = () => {
   const [showUpsell, setShowUpsell] = useState(false);
@@ -253,12 +248,13 @@ const OfferSection = () => {
 
             {/* PLANO BÁSICO */}
             <motion.div
+              className="self-start"
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
             >
-              <div className="relative bg-white rounded-3xl shadow-lg border-[3px] border-gray-300 overflow-visible h-full flex flex-col">
-                <div className="p-5 pt-8 md:p-6 md:pt-9 flex flex-col flex-1">
+              <div className="relative bg-white rounded-3xl shadow-lg border-[3px] border-gray-300 overflow-visible flex flex-col">
+                <div className="p-4 md:p-5 flex flex-col flex-1">
                   <div className="text-center mb-1">
                     <span className="inline-block bg-gray-200 text-gray-600 text-[10px] md:text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full border border-gray-300">
                       Pacote Básico
@@ -291,26 +287,14 @@ const OfferSection = () => {
                           <span className="text-sm font-bold text-green-600">{item}</span>
                         </li>
                       ))}
-                      {basicMissingItems.map((item, i) => (
-                        <li key={`miss-${i}`} className="flex items-center gap-2.5">
-                          <div className="w-5 h-5 rounded-full bg-red-500/15 flex items-center justify-center flex-shrink-0">
-                            <X className="w-3.5 h-3.5 text-red-500" />
-                          </div>
-                          <span className="text-sm font-bold text-foreground line-through decoration-red-400 decoration-1">{item}</span>
-                        </li>
-                      ))}
-                      {premiumBonusItems.map((item, i) => (
-                        <li key={`bonus-${i}`} className="flex items-center gap-2.5">
-                          <div className="w-5 h-5 rounded-full bg-red-500/15 flex items-center justify-center flex-shrink-0">
-                            <X className="w-3.5 h-3.5 text-red-500" />
-                          </div>
-                          <span className="text-sm font-semibold text-foreground line-through decoration-red-400 decoration-1">{item}</span>
-                        </li>
-                      ))}
+                      <li className="flex items-center gap-2.5 rounded-lg border border-border bg-muted/30 p-2 mt-1">
+                        <X className="w-4 h-4 shrink-0 text-muted-foreground" />
+                        <span className="text-xs text-muted-foreground">Sem os 19 bônus temáticos do Premium</span>
+                      </li>
                     </ul>
                   </div>
 
-                  <div className="mt-auto">
+                  <div className="mt-2">
                     <div className="rounded-full mb-4">
                       <Button
                         type="button"
@@ -329,7 +313,7 @@ const OfferSection = () => {
                     <img
                       src={paymentMethods.url}
                       alt="Compra 100% segura: Pix, cartão de crédito e débito, Apple Pay e Google Pay"
-                      width={1000} height={333} className="w-full max-w-md mx-auto mt-3"
+                      width={1000} height={333} className="w-full max-w-[260px] mx-auto mt-2"
                       loading="lazy"
                       decoding="async"
                     />

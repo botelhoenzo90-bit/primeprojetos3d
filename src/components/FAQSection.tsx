@@ -4,14 +4,14 @@ import { HelpCircle } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const faqs = [
-  { q: "O que está incluído na biblioteca?", a: "O acesso inclui os arquivos e as coleções descritos no plano escolhido. Confira os detalhes da oferta e do checkout antes de finalizar a compra." },
-  { q: "Como recebo meu acesso?", a: "Após a confirmação do pagamento, você receberá as instruções de acesso pelos canais informados no momento da compra." },
-  { q: "Os modelos funcionam em qualquer impressora 3D?", a: "Os arquivos STL são compatíveis com muitos fluxos de impressão 3D, mas você deve conferir o formato e ajustar o modelo no fatiador conforme sua impressora e material." },
-  { q: "Preciso saber criar modelos em 3D?", a: "Não é necessário modelar do zero para explorar os arquivos. Você precisará preparar e fatiar os modelos de acordo com o equipamento que utiliza." },
-  { q: "A biblioteca realmente tem mais de 100 mil modelos?", a: "A biblioteca é apresentada com mais de 100 mil modelos 3D. Consulte a descrição do plano para confirmar o conteúdo incluído e as condições de acesso." },
-  { q: "Posso vender os produtos que imprimir?", a: "Isso depende da licença de cada arquivo. Antes de comercializar peças físicas, confira se o modelo permite uso comercial e respeite os direitos do criador." },
-  { q: "Como funciona a garantia?", a: "A oferta informa garantia de 7 dias. Se precisar solicitar reembolso, siga as condições e o procedimento da plataforma de pagamento." },
-  { q: "O acesso é físico ou digital?", a: "O produto é digital. O acesso é liberado após a confirmação do pagamento, conforme as instruções enviadas." },
+  { q: "Qual é a diferença entre o Básico e o Premium?", a: "O Básico custa R$ 10,00 e inclui mais de 50 mil arquivos STL, organizados por categorias. O Premium custa R$ 39,90 e inclui mais de 100 mil arquivos STL e os 19 bônus temáticos mostrados na oferta." },
+  { q: "Como recebo meu acesso?", a: "Após a confirmação do pagamento, você recebe as instruções de acesso pelo WhatsApp e e-mail informados na compra. Preencha seus dados corretamente para receber tudo." },
+  { q: "Os arquivos funcionam na minha impressora 3D?", a: "Os modelos são arquivos STL. Abra o arquivo no seu fatiador e ajuste tamanho, suportes e configurações para a sua impressora e o material escolhido." },
+  { q: "Preciso saber criar modelos em 3D?", a: "Não precisa modelar do zero: os arquivos já estão prontos. Basta escolher um modelo, prepará-lo no fatiador e enviar para a impressora. Conhecimentos básicos de impressão ajudam nesse processo." },
+  { q: "É uma assinatura ou pagamento único?", a: "É um pagamento único pelo pacote escolhido, sem mensalidade." },
+  { q: "Posso vender as peças que imprimir?", a: "Você pode vender peças de modelos cuja licença permite uso comercial. Verifique a licença de cada arquivo antes de vender; a compra do pacote não substitui a autorização do criador." },
+  { q: "Como funciona a garantia de 7 dias?", a: "Você tem 7 dias de garantia. Se precisar solicitar reembolso, faça o pedido pela plataforma de pagamento dentro desse prazo." },
+  { q: "Vou receber algo pelos Correios?", a: "Não. Este é um produto digital: você recebe acesso aos arquivos, não uma impressora ou peças físicas." },
 ];
 
 const FAQSection = () => (

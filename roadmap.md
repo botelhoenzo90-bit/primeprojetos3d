@@ -1,4 +1,5 @@
 # Tasks
+- [x] Compact hero and Basic offer, replace artwork with supplied no-price image, clarify FAQ and add practical market-example captions; browser verified at 320px/394px/1280px with initial CTA fully visible, five Basic list items, loaded artwork, working FAQ and no overflow/runtime errors; build OK.
 - [x] Replace main hero artwork, align benefit badges, shorten library feature blocks and change offer notices to “Receba acesso pelo”; browser verified at 393px/1280px with loaded artwork, centered badge column and no overflow; build OK.
 - [x] Replace supplied headline/payment artwork, enlarge and center hero topics, add WhatsApp/email symbols to offer delivery notices; browser verified at 394px/1280px with loaded images and visible popup actions, no overflow; build OK.
 - [x] Replace hero heading/subtitle with supplied artwork; compact Helvetica topics, alternate delivery/guarantee CTA notices, remove requested messages and correct bonus names against images in carousel and offer lists. Browser verified at 394px/1280px, image loaded, no overflow or runtime errors; build OK.

@@ -267,7 +267,7 @@ const OfferSection = () => {
                   <div className="text-center mb-4 mt-2">
                     <span className="text-red-600 font-extrabold line-through text-3xl md:text-4xl block mb-0.5">R$ 47,00</span>
                     <p className="text-sm text-foreground font-semibold mb-0.5">por apenas</p>
-                    <div className="text-5xl md:text-6xl font-extrabold text-foreground">
+                    <div className="text-5xl md:text-6xl font-extrabold text-notice-success">
                       {OFFER_PRICES.basic.toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}
                     </div>
                   </div>
@@ -284,7 +284,7 @@ const OfferSection = () => {
                           <div className="w-5 h-5 rounded-full bg-notice-success/15 flex items-center justify-center flex-shrink-0">
                             <Check className="w-3.5 h-3.5 text-notice-success" />
                           </div>
-                          <span className="text-sm font-bold text-foreground">{item}</span>
+                          <span className="text-sm font-normal text-foreground">{item}</span>
                         </li>
                       ))}
                       <li className="flex items-center gap-2.5 rounded-lg border border-border bg-muted/30 p-2 mt-1">

@@ -1,4 +1,5 @@
 # Tasks
+- [x] Remove bold Basic benefits, restore green Basic price, center market pricing guidance and add thin blue hero border; browser verified at 394px/1280px without overflow/runtime errors; build OK.
 - [x] Adjust Basic offer verification colors and old price, bonus heading and requested market text removal; enlarge borderless hero artwork. Browser verified at 394px/1280px without overflow/runtime errors; build OK.
 - [x] Compact hero and Basic offer, replace artwork with supplied no-price image, clarify FAQ and add practical market-example captions; browser verified at 320px/394px/1280px with initial CTA fully visible, five Basic list items, loaded artwork, working FAQ and no overflow/runtime errors; build OK.
 - [x] Replace main hero artwork, align benefit badges, shorten library feature blocks and change offer notices to “Receba acesso pelo”; browser verified at 393px/1280px with loaded artwork, centered badge column and no overflow; build OK.

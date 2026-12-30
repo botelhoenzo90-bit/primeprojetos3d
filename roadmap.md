@@ -1,4 +1,5 @@
 # Tasks
+- [x] Replace hero artwork with the supplied Mega Pack Premium image and thicken its blue border to 4px; browser verified at 394px/1280px with the image loaded and no overflow or runtime errors.
 - [x] Remove bold Basic benefits, restore green Basic price, center market pricing guidance and add thin blue hero border; browser verified at 394px/1280px without overflow/runtime errors; build OK.
 - [x] Adjust Basic offer verification colors and old price, bonus heading and requested market text removal; enlarge borderless hero artwork. Browser verified at 394px/1280px without overflow/runtime errors; build OK.
 - [x] Compact hero and Basic offer, replace artwork with supplied no-price image, clarify FAQ and add practical market-example captions; browser verified at 320px/394px/1280px with initial CTA fully visible, five Basic list items, loaded artwork, working FAQ and no overflow/runtime errors; build OK.

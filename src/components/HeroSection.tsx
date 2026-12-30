@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import logo from "@/assets/topo/logo.png.asset.json";
 import headline from "@/assets/topo/titulo-impressora.webp.asset.json";
 import AccessNotice from "@/components/AccessNotice";
-import megaPack from "@/assets/topo/mega-pack-sem-preco.webp.asset.json";
+import megaPack from "@/assets/topo/mega-pack-premium-100mil.webp.asset.json";
 import perfil1 from "@/assets/perfis/perfil-1.webp.asset.json";
 import perfil2 from "@/assets/perfis/perfil-2.webp.asset.json";
 import perfil3 from "@/assets/perfis/perfil-3.webp.asset.json";
@@ -19,8 +19,8 @@ const HeroSection = () => (
         <img src={headline.url} alt="Transforme sua Impressora 3D em uma Máquina de Criar Produtos que Vendem Todos os Dias" width={1600} height={486} fetchPriority="high" className="block w-full h-auto" loading="eager" decoding="async" />
       </h1>
       <p className="w-full max-w-4xl text-green-title text-sm sm:text-base md:text-xl font-extrabold leading-snug md:leading-tight mb-2">Acesse mais de <strong className="inline-block whitespace-nowrap rounded-md bg-primary text-primary-foreground px-2 py-0.5">100 mil arquivos STL</strong> prontos para imprimir e crie produtos incríveis para vender todos os dias.</p>
-      <div className="w-full max-w-[280px] sm:max-w-[340px] md:max-w-[420px] overflow-hidden rounded-lg border border-primary bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL">
-        <img src={megaPack.url} alt="Mega Pack com mais de 100 mil arquivos STL para impressão 3D, acesso imediato e bônus de calculadora de custos e lucros" width={800} height={800} className="block w-full h-auto" loading="eager" decoding="async" />
+      <div className="w-full max-w-[280px] sm:max-w-[340px] md:max-w-[420px] overflow-hidden rounded-lg border-4 border-primary bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL">
+        <img src={megaPack.url} alt="Mega Pack Premium com mais de 100 mil arquivos STL para impressão 3D, a partir de R$ 10,00, acesso imediato e bônus premium de calculadora de custos e lucros" width={800} height={800} className="block w-full h-auto" loading="eager" decoding="async" />
       </div>
       <ul className="mt-2 grid w-full max-w-lg grid-cols-2 gap-1.5 text-left font-[Helvetica,Arial,sans-serif] text-xs md:text-sm leading-snug text-foreground sm:grid-cols-2" aria-label="O que você encontra na biblioteca">
         {[

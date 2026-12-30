@@ -22,7 +22,7 @@ const HeroSection = () => (
       <div className="w-full max-w-[280px] sm:max-w-[340px] md:max-w-[300px] lg:max-w-[320px] overflow-hidden rounded-lg border-4 border-primary bg-muted" aria-label="Divulgação da Prime Biblioteca 3D com mais de 100 mil arquivos STL">
         <img src={megaPack.url} alt="Mega Pack Premium com mais de 100 mil arquivos STL para impressão 3D, a partir de R$ 10,00, acesso imediato e bônus premium de calculadora de custos e lucros" width={800} height={800} className="block w-full h-auto" loading="eager" decoding="async" />
       </div>
-      <ul className="mt-1.5 grid w-full max-w-md grid-cols-2 gap-1.5 text-left font-[Helvetica,Arial,sans-serif] text-xs leading-snug text-foreground md:max-w-4xl md:grid-cols-4" aria-label="O que você encontra na biblioteca">
+      <ul className="mt-1.5 grid w-full max-w-md grid-cols-2 gap-1.5 text-left font-[Helvetica,Arial,sans-serif] text-xs leading-snug text-foreground md:max-w-lg md:grid-cols-2" aria-label="O que você encontra na biblioteca">
         {[
           <><strong>+100 mil arquivos STL</strong> prontos para imprimir</>,
           <>Decoração, utilidades, brinquedos e muito mais</>,

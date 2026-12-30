@@ -55,3 +55,5 @@
 - [x] Fix checkout tracking: forward every UTM/click-id to Cakto, fire InitiateCheckout on click and Purchase on the new /obrigado return page with a stable event id; 34 tests passed, browser confirmed UTMs in the checkout address and the Purchase call with value 39,90. Meta receipt still unverified (sandbox browser sends no hit; check Test Events).
 
 - [x] Compact desktop hero to mobile style: smaller headline/artwork, four benefit cards in one row, balanced two-line subtitle; button fully visible at 1280x800 and 1440x900, mobile unchanged; 39 tests passed, build OK.
+
+- [x] Return the four hero cards to two columns on desktop; section stays more compact than before (952px vs 1156px), 39 tests passed, build OK.
